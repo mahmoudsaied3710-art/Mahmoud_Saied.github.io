@@ -1,8 +1,53 @@
 import { useState } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
-import { ChevronDown, Github, Image as ImageIcon, RadioTower, Router, Server, Cpu, ArrowDownUp } from 'lucide-react'
+import { ChevronDown, Github, Image as ImageIcon, RadioTower, Router, Server, Cpu, ArrowDownUp, FolderGit2 } from 'lucide-react'
 import Section from './Section.jsx'
 import { project } from '../data.js'
+
+const additionalProjects = [
+  {
+    title: 'Virtual Networks Laboratory',
+    category: 'Networking & Emulation',
+    description: 'Built and tested virtual network topologies using Linux and CORE Network Emulator; configured and analyzed communication between virtual nodes and applied network troubleshooting.',
+    tech: ['Linux', 'CORE Network Emulator', 'Network Troubleshooting'],
+  },
+  {
+    title: '5G Communication System Simulation',
+    category: 'Wireless & 5G',
+    description: 'Simulated a MIMO-OFDM 5G system using MATLAB and analyzed BER.',
+    tech: ['MATLAB', 'MIMO-OFDM', '5G', 'BER'],
+  },
+  {
+    title: 'GEO Satellite Communication System',
+    category: 'Satellite Communications',
+    description: 'Designed and simulated a geostationary satellite communication link.',
+    tech: ['Satellite Communications', 'GEO', 'Simulation'],
+  },
+  {
+    title: 'BER Comparison GUI',
+    category: 'Signal Processing & MATLAB',
+    description: 'Developed a MATLAB GUI to compare theoretical and simulated BER.',
+    tech: ['MATLAB', 'GUI', 'BER'],
+  },
+  {
+    title: '16-Bit ALU Design',
+    category: 'Digital Logic Design',
+    description: 'Designed and verified a 16-bit ALU using Xilinx ISE.',
+    tech: ['Xilinx ISE', '16-Bit ALU', 'Digital Design'],
+  },
+  {
+    title: 'Smart Irrigation System',
+    category: 'Embedded Systems',
+    description: 'Developed an automated irrigation system using Atmel microcontrollers and Proteus.',
+    tech: ['Atmel', 'Proteus', 'Embedded Systems'],
+  },
+  {
+    title: 'Square Loop Antenna Design',
+    category: 'RF & Antenna Engineering',
+    description: 'Designed and optimized an antenna using CST Studio Suite.',
+    tech: ['CST Studio Suite', 'Antenna Design'],
+  },
+]
 
 function Architecture() {
   const blocks = [
@@ -31,7 +76,7 @@ function Architecture() {
 export default function Project() {
   const [open, setOpen] = useState(true)
   return (
-    <Section id="projects" title="Featured project" intro="A final-year team project combining wireless communications theory, software-defined radio and real-time prototyping.">
+    <Section id="projects" title="Projects & Graduation Work" intro="A final-year graduation project alongside academic and hands-on engineering projects across networking, wireless communications, embedded systems, and RF design.">
       <article className="overflow-hidden rounded-2xl border border-accent/30 bg-surface shadow-glow">
         <div className="grid lg:grid-cols-[.85fr_1.15fr]">
           <div className="flex min-h-[260px] flex-col items-center justify-center border-b border-white/10 bg-bg/70 p-8 text-center lg:border-b-0 lg:border-r">
@@ -74,6 +119,28 @@ export default function Project() {
           </motion.div>}
         </AnimatePresence>
       </article>
+
+      <div className="mt-8 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+        {additionalProjects.map((item) => (
+          <article key={item.title} className="flex flex-col justify-between rounded-2xl border border-white/10 bg-surface p-6 transition hover:border-sky/40">
+            <div>
+              <div className="flex items-center justify-between gap-2">
+                <span className="text-xs font-semibold uppercase tracking-[.14em] text-sky">{item.category}</span>
+                <FolderGit2 size={17} className="text-muted" aria-hidden="true" />
+              </div>
+              <h3 className="mt-3 font-display text-lg font-bold leading-snug">{item.title}</h3>
+              <p className="mt-2.5 text-sm leading-relaxed text-muted">{item.description}</p>
+            </div>
+            <ul className="mt-5 flex flex-wrap gap-2" aria-label={`Technologies used in ${item.title}`}>
+              {item.tech.map((t) => (
+                <li key={t} className="rounded-md border border-sky/10 bg-accent/10 px-2.5 py-1 text-xs text-sky">
+                  {t}
+                </li>
+              ))}
+            </ul>
+          </article>
+        ))}
+      </div>
     </Section>
   )
 }
