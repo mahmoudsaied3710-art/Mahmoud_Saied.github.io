@@ -1,7 +1,7 @@
 import { useState } from 'react'
-import { Mail, Github, Linkedin, MapPin, Send, AlertCircle } from 'lucide-react'
+import { Mail, Github, Linkedin, MapPin, Send, AlertCircle, Phone, MessageCircle } from 'lucide-react'
 import Section from './Section.jsx'
-import { CONTACT_EMAIL, GITHUB, LINKEDIN } from '../data.js'
+import { CONTACT_EMAIL, GITHUB, LINKEDIN, PHONES } from '../data.js'
 
 const field = 'mt-2 w-full rounded-lg border border-white/15 bg-bg px-4 py-3 text-ink placeholder:text-muted/60 focus:border-sky focus:outline-none'
 
@@ -39,6 +39,23 @@ export default function Contact() {
           </div>
           <ul className="space-y-5">
             <li><a className={link} href={CONTACT_EMAIL ? `mailto:${CONTACT_EMAIL}` : '#contact'}><Mail className="text-sky" size={20} aria-hidden="true" />{CONTACT_EMAIL || 'Email address to be added'}</a></li>
+            {PHONES.map((p) => (
+              <li key={p.tel} className="flex flex-wrap items-center justify-between gap-3">
+                <a className={link} href={`tel:${p.tel}`}>
+                  <Phone className="text-sky" size={20} aria-hidden="true" />
+                  <span>{p.display}</span>
+                </a>
+                <a
+                  href={`https://wa.me/${p.whatsapp}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={`Chat on WhatsApp ${p.display}`}
+                  className="inline-flex items-center gap-1.5 rounded-md border border-emerald-500/30 bg-emerald-500/10 px-2.5 py-1 text-xs font-medium text-emerald-400 transition hover:bg-emerald-500/20"
+                >
+                  <MessageCircle size={14} aria-hidden="true" /> WhatsApp
+                </a>
+              </li>
+            ))}
             <li><a className={link} href={LINKEDIN} target="_blank" rel="noopener noreferrer"><Linkedin className="text-sky" size={20} aria-hidden="true" />LinkedIn profile</a></li>
             <li><a className={link} href={GITHUB} target="_blank" rel="noopener noreferrer"><Github className="text-sky" size={20} aria-hidden="true" />GitHub profile</a></li>
             <li className={link}><MapPin className="text-sky" size={20} aria-hidden="true" />Giza, Egypt</li>
