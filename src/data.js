@@ -6,6 +6,11 @@ export const CV_FILE = 'Mahmoud-Saied-CV.pdf' // put the file in /public
 export const GITHUB = 'https://github.com/mahmoudsaied3710-art'
 export const LINKEDIN = 'https://www.linkedin.com/in/mahmoud-saied7/'
 
+export const PHONES = [
+  { display: '+20 151 530 8235', tel: '+201515308235', whatsapp: '201515308235' },
+  { display: '+20 128 987 3512', tel: '+201289873512', whatsapp: '201289873512' },
+]
+
 export const nav = [
   ['about', 'About'], ['skills', 'Skills'], ['certifications', 'Certifications'], ['projects', 'Project'],
   ['experience', 'Experience'], ['education', 'Education'], ['contact', 'Contact'],
