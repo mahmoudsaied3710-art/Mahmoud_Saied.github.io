@@ -1,7 +1,7 @@
 import { Network, Wrench, RadioTower, Users, Router, Cable, Wifi, ShieldCheck, Activity, Terminal, Cpu, Monitor, FileText, Radio, Lightbulb, MessageSquare, Search, Server } from 'lucide-react'
 
 // Replace these placeholders with your real details.
-export const EMAIL = 'mahmoud.saied3710@gmail.com'
+export const CONTACT_EMAIL = 'mahmoud.saied3710@gmail.com'
 export const CV_FILE = 'Mahmoud-Saied-CV.pdf' // put the file in /public
 export const GITHUB = 'https://github.com/mahmoudsaied3710-art'
 export const LINKEDIN = 'https://www.linkedin.com/in/mahmoud-saied7/'
