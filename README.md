@@ -2,7 +2,7 @@
 
 A responsive personal portfolio built with React, Vite, Tailwind CSS, Lucide icons and Framer Motion. Configured for GitHub Pages.
 
-**Live URL (after deployment):** https://mahmoudsaied3710-art.github.io/Mahmoud.Saied.github.io/
+**Live URL (after deployment):** https://mahmoudsaied3710-art.github.io/Mahmoud_Saied.github.io/
 
 ## Run locally
 
@@ -32,7 +32,7 @@ Do not publish certificate IDs, links, results or experience details unless they
 
 ## GitHub Pages deployment
 
-The Vite base path is configured for a repository named **`Mahmoud.Saied.github.io`**. If the repository name changes, update `base` in `vite.config.js`.
+The Vite base path is configured for a repository named **`Mahmoud_Saied.github.io`**. If the repository name changes, update `base` in `vite.config.js`.
 
 1. Create a **public** repository named `Mahmoud.Saied.github.io` under `mahmoudsaied3710-art` (or use the existing repository with that exact name).
 2. Upload the contents of this project to the repository root. Do not upload `node_modules` or the ZIP file.
@@ -50,7 +50,7 @@ git init
 git add .
 git commit -m "Publish personal portfolio"
 git branch -M main
-git remote add origin https://github.com/mahmoudsaied3710-art/Mahmoud.Saied.github.io.git
+git remote add origin https://github.com/mahmoudsaied3710-art/Mahmoud_Saied.github.io.git
 git push -u origin main
 ```
 
