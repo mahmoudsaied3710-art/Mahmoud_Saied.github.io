@@ -113,8 +113,6 @@ export const projects = [
     tags: ['ATmega32', 'Proteus', 'Embedded Systems'],
   },
 ]
-  repo: '', // add your GitHub repository URL here when available
-}
 
 // kind: Training | Hands-on practice. There is no employment entry because there is none yet.
 export const timeline = [
