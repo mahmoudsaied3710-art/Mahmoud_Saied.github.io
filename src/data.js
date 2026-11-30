@@ -74,18 +74,45 @@ export const certifications = [
   },
 ]
 
-export const project = {
-  title: 'USRP-Based Real-Time Prototyping of Cognitive Radio NOMA Systems for 5G/6G Networks',
-  description: 'Developed a real-time prototype of a Cognitive Radio Non-Orthogonal Multiple Access (CR-NOMA) communication system using NI USRP hardware and LabVIEW.',
-  tech: ['NI USRP-2920', 'LabVIEW', 'MATLAB', 'BPSK', 'QPSK', '8-PSK', 'Successive Interference Cancellation (SIC)', 'Cognitive Radio', '5G/6G Wireless Communications'],
-  contributions: [
-    'Worked on configuring and testing wireless communication systems.',
-    'Implemented and tested a two-user NOMA communication scenario.',
-    'Explored power allocation and SIC receiver concepts.',
-    'Applied Cognitive Radio principles.',
-    'Collaborated with a team to implement and troubleshoot the system.',
-    'Analyzed system performance.',
-  ],
+export const projects = [
+  {
+    title: 'USRP-Based Real-Time Prototyping of Cognitive Radio NOMA Systems (5G/6G)',
+    description:
+      'Designed and simulated Cognitive Radio and NOMA systems using MATLAB, analyzing spectrum efficiency, interference management, and BER, with real-time prototyping and validation using LabVIEW and NI USRP hardware.',
+    tags: ['MATLAB', 'LabVIEW', 'USRP', '5G/6G'],
+    image: 'projects/graduation-project.png',
+  },
+  {
+    title: 'Virtual Networks Laboratory',
+    description:
+      'Built and tested virtual network topologies using Linux and CORE Network Emulator, configured communication between virtual nodes, and practiced network troubleshooting.',
+    tags: ['Linux', 'CORE Emulator', 'Networking', 'Troubleshooting'],
+  },
+  {
+    title: '5G Communication System Simulation',
+    description:
+      'Simulated a MIMO-OFDM 5G communication system in MATLAB and evaluated Bit Error Rate (BER) performance.',
+    tags: ['MATLAB', 'MIMO-OFDM', '5G', 'Communications'],
+  },
+  {
+    title: 'GEO Satellite Communication System',
+    description:
+      'Designed and simulated a geostationary satellite communication link and analyzed system parameters.',
+    tags: ['Satellite', 'RF & Comms', 'Simulation'],
+  },
+  {
+    title: '16-Bit ALU Design',
+    description:
+      'Designed and verified a 16-bit Arithmetic Logic Unit in Verilog using Xilinx ISE.',
+    tags: ['Verilog', 'Xilinx ISE', 'Digital Design'],
+  },
+  {
+    title: 'Smart Irrigation System',
+    description:
+      'Built and simulated an automated smart irrigation system using Atmel microcontrollers and Proteus.',
+    tags: ['ATmega32', 'Proteus', 'Embedded Systems'],
+  },
+]
   repo: '', // add your GitHub repository URL here when available
 }
 
