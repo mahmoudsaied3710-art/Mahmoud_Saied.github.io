@@ -27,11 +27,31 @@ export const skills = [
 
 // Add `link` (certificate URL) and/or `image` (path in /public) when you have them.
 export const certifications = [
-  { name: 'CCNA Training', provider: 'NTI' },
-  { name: 'Introduction to Cybersecurity', provider: 'Cisco' },
-  { name: 'Modern AI Introduction', provider: 'Cisco' },
-  { name: 'IT Customer Support', provider: 'Cisco' },
-  { name: 'Digital Forensics', provider: 'ITI' },
+  {
+    name: 'CCNA Training',
+    provider: 'NTI',
+    link: 'certificates/ccna.pdf',
+  },
+  {
+    name: 'Introduction to Cybersecurity',
+    provider: 'Cisco',
+    link: 'certificates/cybersecurity.pdf',
+  },
+  {
+    name: 'Modern AI Introduction',
+    provider: 'Cisco',
+    link: 'certificates/modern-ai.pdf',
+  },
+  {
+    name: 'IT Customer Support',
+    provider: 'Cisco',
+    link: 'certificates/it-support.pdf',
+  },
+  {
+    name: 'Digital Forensics',
+    provider: 'ITI',
+    link: 'certificates/digital-forensics.pdf',
+  },
   {
     name: 'Technical Support Fundamentals',
     provider: 'Google (Coursera)',
@@ -42,8 +62,16 @@ export const certifications = [
     provider: 'Cisco Networking Academy & OpenEDG',
     link: 'certificates/english-for-it-1.pdf',
   },
-  { name: 'MCSE Training', provider: 'Training course' },
-  { name: 'CCTV Training', provider: 'Training course' },
+  {
+    name: 'MCSE Training',
+    provider: 'Training course',
+    link: 'certificates/mcse.pdf',
+  },
+  {
+    name: 'CCTV Training',
+    provider: 'Training course',
+    link: 'certificates/cctv.pdf',
+  },
 ]
 
 export const project = {
