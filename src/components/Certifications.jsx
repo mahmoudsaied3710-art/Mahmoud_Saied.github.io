@@ -14,9 +14,9 @@ export default function Certifications() {
             <div className="p-5">
               <h3 className="font-display font-semibold">{c.name}</h3>
               <p className="mt-1 text-sm text-muted">{c.provider}</p>
-              {c.link
-                ? <a href={c.link} target="_blank" rel="noopener noreferrer" className="mt-4 inline-flex items-center gap-1.5 text-sm text-sky hover:underline">View certificate <ExternalLink size={14} aria-hidden="true" /></a>
-                : <p className="mt-4 text-xs text-muted/70">Certificate link coming soon</p>}
+             {c.link
+  ? <a href={c.link.startsWith('http') ? c.link : `${import.meta.env.BASE_URL}${c.link}`} target="_blank" rel="noopener noreferrer" className="mt-4 inline-flex items-center gap-1.5 text-sm text-sky hover:underline">View certificate <ExternalLink size={14} aria-hidden="true" /></a>
+  : <p className="mt-4 text-xs text-muted/70">Certificate link coming soon</p>}
             </div>
           </li>
         ))}
