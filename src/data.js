@@ -32,7 +32,17 @@ export const certifications = [
   { name: 'Modern AI Introduction', provider: 'Cisco' },
   { name: 'IT Customer Support', provider: 'Cisco' },
   { name: 'Digital Forensics', provider: 'ITI' },
-  { name: 'MCSA Training', provider: 'Training course' },
+  {
+    name: 'Technical Support Fundamentals',
+    provider: 'Google (Coursera)',
+    link: 'https://coursera.org/verify/UF995OTG1MWZ',
+  },
+  {
+    name: 'English for IT 1',
+    provider: 'Cisco Networking Academy & OpenEDG',
+    link: 'certificates/english-for-it-1.pdf',
+  },
+  { name: 'MCSE Training', provider: 'Training course' },
   { name: 'CCTV Training', provider: 'Training course' },
 ]
 
