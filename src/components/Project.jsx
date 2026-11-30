@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import { ChevronDown, Github, Image as ImageIcon, RadioTower, Router, Server, Cpu, ArrowDownUp, FolderGit2 } from 'lucide-react'
 import Section from './Section.jsx'
-import { project } from '../data.js'
+import { projects } from '../data.js'
 
 const additionalProjects = [
   {
